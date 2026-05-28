@@ -1,0 +1,15 @@
+{
+  "rules": {
+    "no-console": "warn",
+    "no-debugger": "error",
+    "eqeqeq": "error",
+    "no-unused-vars": "warn",
+    "no-const-assign": "error"
+  },
+  "ignorePatterns": [
+    "dist",
+    "node_modules",
+    "src/routeTree.gen.ts",
+    "storybook-static"
+  ]
+}

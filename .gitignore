@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# storybook
+storybook-static/
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# test results
+test-results/
+playwright-report/
+coverage/
+
+# generated
+src/routeTree.gen.ts
